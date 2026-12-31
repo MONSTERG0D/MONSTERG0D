@@ -1,8 +1,13 @@
-- 👋 Hi, I’m @MONSTERG0D
-- 👀 I’m interested in ...WEBDEV AND GAMEDEV
-- 🌱 I’m currently learning ...JAVASCRIPT&PYTHON
-- 💞️ I’m looking to collaborate on A____something_______ GAME BUT I STILL DIDN'T FIGURE OUT STORY
-- 📫 How to reach me ...EMAIL ME @AS3498558@GMAIL.COM
-- ⚡ Fun fact: HOBBIES ARE DRAWING AND BADMINTON
+👋 Hi, I'm @MONSTERG0D.
 
+👀 Interested in Web Development, Game Development and Software Engineering.
 
+🌱 Currently learning C++, JavaScript and Python.
+
+🎮 Building projects, experimenting with ideas and exploring game development.
+
+💡 Looking to collaborate on interesting software and game development projects.
+
+🎨 Outside coding: Drawing, badminton and exploring creative ideas.
+
+🌐 Portfolio: [https://theaamirsheikh.com]
